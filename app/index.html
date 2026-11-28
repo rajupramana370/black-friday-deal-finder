@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder 2026 — Real Deals, Checked</title>
+<meta name="description" content="26 real Black Friday and Cyber Monday deals from Amazon, Walmart, Best Buy and Target, each checked against the store on 28 November 2026. Search, filter by category, store and discount, and see whether a deal is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">Black Friday 2026 &middot; Fri 27 Nov &ndash; Cyber Monday 30 Nov</p>
+  <h1>BLACK FRIDAY<br>DEAL FINDER</h1>
+  <p class="sub">Real deals from real stores &mdash; every price checked against the store's own page. No inflated anchors, no fake discounts, no placeholders.</p>
+  <div class="stats" id="stats"></div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Find a deal">
+    <input id="search" type="search" placeholder="Search a product, e.g. AirPods, Dyson, LEGO&hellip;" aria-label="Search deals" autocomplete="off">
+    <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+    <div class="row">
+      <label>Store
+        <select id="store-filter">
+          <option value="">All stores</option>
+          <option>Amazon</option>
+          <option>Walmart</option>
+          <option>Best Buy</option>
+          <option>Target</option>
+        </select>
+      </label>
+      <label>Minimum discount
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="15">15% off or more</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount first</option>
+          <option value="saving">Biggest $ saving first</option>
+          <option value="price-asc">Lowest price first</option>
+          <option value="price-desc">Highest price first</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <section class="grid" id="grid" aria-label="Deals"></section>
+  <p class="empty" id="empty" hidden>No deals match that search. Try a different word, store or discount.</p>
+
+  <section class="verdict-key" aria-label="How the verdict works">
+    <h2>Is it really a deal?</h2>
+    <p>Every card carries a verdict, worked out from the discount alone &mdash; no vibes, no sponsored picks:</p>
+    <ul>
+      <li><span class="badge deep">DEEP CUT</span> 50% off or more. The rare ones.</li>
+      <li><span class="badge real">REAL DEAL</span> 25&ndash;49% off. A genuine cut on the store's own list price.</li>
+      <li><span class="badge solid">SOLID</span> 15&ndash;24% off. Worth it if you were buying anyway.</li>
+      <li><span class="badge small">SMALL CUT</span> Under 15% off. Only worth it for something scarce or bundled.</li>
+    </ul>
+    <p>Usual prices are the store's own list prices. A deal is never judged on a price no store showed.</p>
+  </section>
+
+  <section class="sales" aria-label="Sale dates">
+    <h2>When each sale ends</h2>
+    <ul id="sale-list"></ul>
+  </section>
+
+  <section class="method" aria-label="How prices were checked">
+    <h2>How the prices were checked</h2>
+    <p>Each price on this page was checked on <strong>28 November 2026, 17:15 UTC</strong>, against the store's own Black Friday page or an independent deal roundup that had checked the store's page that same weekend (The Shortcut, 9to5Toys, PopSci, TradingView, flashdealfeed, Walmart.com). The source is named on every card. Prices move fast during Black Friday week &mdash; always confirm the price on the store before you buy. This page loads nothing from the network and stores nothing about you.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Black Friday Deal Finder 2026 &mdash; an independent, hand-checked list. Not affiliated with Amazon, Walmart, Best Buy, Target or any brand shown. Product names belong to their owners.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
